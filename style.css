@@ -1,0 +1,111 @@
+/* --- CONFIGURATION GLOBALE --- */
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: #f4f4f4;
+}
+
+h1, h2, h3 {
+  font-weight: bold;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  width: 900px;
+  margin: 0 auto;
+}
+
+.text-center {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.banner {
+  background-image: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)), url('images/Banniere_landingpage.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 150px 0;
+  text-align: center;
+  color: white;
+}
+
+.banner h1 {
+  font-size: 50px;
+  margin: 0;
+  text-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+.banner p {
+  font-size: 24px;
+  opacity: 0.8;
+  margin-bottom: 30px;
+  text-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+.btn-yellow {
+  background-color: #F7B500;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn-yellow:hover {
+  background-color: #dfa300;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 50px;
+}
+
+.card-category {
+  background-size: cover;
+  background-position: center;
+  height: 200px;
+  width: 30%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+  border-radius: 5px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.card-category:hover {
+  transform: scale(1.05);
+}
+
+.footer {
+  background: #333;
+  padding: 60px 0;
+  text-align: center;
+  color: white;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.footer-links a {
+  color: white;
+  font-size: 30px;
+  opacity: 0.5;
+  transition: opacity 0.3s ease;
+}
+
+.footer-links a:hover {
+  opacity: 1;
+}
